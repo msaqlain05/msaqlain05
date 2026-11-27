@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Muhammad%20Saqlain&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Data%20Scientist%20%7C%20ML%20Engineer%20%7C%20Python%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Muhammad%20Saqlain&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Backend%20Developer%20%7C%20Python%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&width=600&lines=👋+Hi%2C+I'm+Muhammad+Saqlain!;📊+BS+Data+Science+Student;🤖+Machine+Learning+Enthusiast;🐍+Python+%7C+Pandas+%7C+Matplotlib;📈+Turning+Data+into+Insights)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&width=600&lines=👋+Hi%2C+I'm+Muhammad+Saqlain!;🤖+AI+Engineer+%7C+Backend+Developer;🐍+Python+%7C+FastAPI+%7C+Django;🧠+Building+Intelligent+Systems;🚀+Turning+Ideas+into+Products)](https://git.io/typing-svg)
 
 </div>
 
@@ -21,12 +21,13 @@ class MuhammadSaqlain:
     location   = "Pakistan 🇵🇰"
     email      = "msaqlain.eng@gmail.com"
 
-    skills     = ["Python", "Data Analysis", "Matplotlib",
-                  "Pandas", "NumPy", "Machine Learning",
-                  "Data Visualization", "Git & GitHub"]
+    roles      = ["AI Engineer 🤖", "Backend Developer 🖥️"]
+    skills     = ["Python", "FastAPI", "Django", "REST APIs",
+                  "Machine Learning", "Deep Learning",
+                  "LLMs", "Pandas", "NumPy", "Git & GitHub"]
 
-    currently  = "Learning Data Science & building cool projects 🚀"
-    fun_fact   = "I turn raw data into beautiful stories 📊"
+    currently  = "Building AI-powered backend systems 🚀"
+    fun_fact   = "I make machines think and backends scale ⚡"
 ```
 
 ---
@@ -41,12 +42,19 @@ class MuhammadSaqlain:
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### Data Science & ML
+### Backend Development
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+### AI & Machine Learning
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ### IDEs & Tools
@@ -98,10 +106,10 @@ class MuhammadSaqlain:
 | 📖 Topic | 📊 Progress |
 |----------|------------|
 | Machine Learning | `████████░░` 80% |
-| Deep Learning | `█████░░░░░` 50% |
-| Data Visualization | `█████████░` 90% |
-| SQL & Databases | `██████░░░░` 60% |
-| Statistics | `███████░░░` 70% |
+| Deep Learning / LLMs | `███████░░░` 70% |
+| Backend (FastAPI/Django) | `████████░░` 80% |
+| REST API Design | `█████████░` 90% |
+| Databases (SQL/NoSQL) | `██████░░░░` 60% |
 
 </div>
 
