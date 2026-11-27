@@ -15,9 +15,6 @@
 ```python
 class MuhammadSaqlain:
     name       = "Muhammad Saqlain"
-    reg_no     = "2024-KIU-BS5408"
-    university = "Karakoram International University"
-    program    = "BS Data Science"
     location   = "Pakistan 🇵🇰"
     email      = "msaqlain.eng@gmail.com"
 
