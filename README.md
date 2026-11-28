@@ -139,22 +139,6 @@ class MuhammadSaqlain:
 
 ---
 
-## 📚 Currently Learning
-
-<div align="center">
-
-| 📖 Topic | 📊 Progress |
-|----------|------------|
-| Machine Learning | `████████░░` 80% |
-| Deep Learning / LLMs | `███████░░░` 70% |
-| Backend (FastAPI/Django) | `████████░░` 80% |
-| REST API Design | `█████████░` 90% |
-| Databases (SQL/NoSQL) | `██████░░░░` 60% |
-
-</div>
-
----
-
 ## 🌐 Connect With Me
 
 <div align="center">
