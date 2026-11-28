@@ -92,18 +92,23 @@ class MuhammadSaqlain:
 
 ## 🚀 Featured Projects
 
-<div align="center">
+- **🧠 Cockpit – AI Software Builder** — Stateful multi-agent LangGraph & Claude 3.5 Sonnet pipeline that extracts Excel formulas/data into Software Requirement Documents (SRDs) and single-file web prototypes with PostgreSQL session memory.  
+  *`Python` · `Flask` · `LangGraph` · `LangChain` · `Claude 3.5 Sonnet` · `PostgreSQL`*
 
-[![Sales Visualization](https://github-readme-stats.vercel.app/api/pin/?username=msaqlain05&repo=Sales_Visualization_Project&theme=tokyonight&hide_border=true&bg_color=0D1117)](https://github.com/msaqlain05/Sales_Visualization_Project)
+- **🎓 ScholarAI – Scholarship Management Platform** — High-throughput async FastAPI backend with JWT/RBAC, OpenAI GPT-4o Vision OCR document verification, automated eligibility scoring, and Cloudflare R2 storage.  
+  *`Python` · `FastAPI` · `PostgreSQL` · `SQLAlchemy` · `GPT-4o Vision` · `Docker` · `Cloudflare R2`*
 
-</div>
+- **💼 RecruitCentral – Recruiting Management Platform** — Scalable Node.js/Express REST API with RBAC, AI resume/PDF data extraction, and a RAG-powered internal knowledge-base chatbot using vector embeddings.  
+  *`Node.js` · `Express.js` · `MongoDB` · `LangChain` · `RAG` · `Vector DBs`*
 
-### 📈 Sales Visualization Project
-> **Tech:** Python · Matplotlib · CSV · PDF Reports
-- 📊 Analyzed monthly sales of 4 products (Laptops, Smartphones, Headphones, Smartwatches) over 6 months
-- 🎨 Generated 5 chart types: Line, Bar, Pie, Multiple Line & Subplots Dashboard
-- 📄 Auto-generated a full **PDF Analysis Report** using `matplotlib.PdfPages`
-- 💾 Dataset stored and read from CSV for real-world data workflow
+- **📝 Proposal AI – Automated Proposal Generation** — Serverless backend on Vercel using LLMs and prompt engineering to generate tailored business proposals with Supabase versioning and tracking.  
+  *`Python / Node.js` · `REST APIs` · `LLMs` · `Vercel` · `Supabase`*
+
+- **🚗 Ride-Sharing Application** — Real-time Django & DRF backend supporting the full ride lifecycle, driver discovery, secure auth, and live rider/driver updates over WebSockets.  
+  *`Python` · `Django` · `Django REST Framework` · `WebSockets`*
+
+- **📈 [Sales Visualization Project](https://github.com/msaqlain05/Sales_Visualization_Project)** — Monthly electronics sales analysis across 4 products generating 5 Matplotlib charts and an automated PDF report.  
+  *`Python` · `Matplotlib` · `CSV` · `PdfPages`*
 
 ---
 
