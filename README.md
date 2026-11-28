@@ -153,10 +153,6 @@ class MuhammadSaqlain:
 
 <div align="center">
 
-### 👀 Profile Views
-
-![Profile Views](https://komarev.com/ghpvc/?username=msaqlain05&color=667eea&style=for-the-badge&label=PROFILE+VIEWS)
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:764ba2,100:667eea&height=100&section=footer" width="100%"/>
 
 </div>
