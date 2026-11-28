@@ -92,23 +92,50 @@ class MuhammadSaqlain:
 
 ## 🚀 Featured Projects
 
-- **🧠 Cockpit – AI Software Builder** — Stateful multi-agent LangGraph & Claude 3.5 Sonnet pipeline that extracts Excel formulas/data into Software Requirement Documents (SRDs) and single-file web prototypes with PostgreSQL session memory.  
-  *`Python` · `Flask` · `LangGraph` · `LangChain` · `Claude 3.5 Sonnet` · `PostgreSQL`*
-
-- **🎓 ScholarAI – Scholarship Management Platform** — High-throughput async FastAPI backend with JWT/RBAC, OpenAI GPT-4o Vision OCR document verification, automated eligibility scoring, and Cloudflare R2 storage.  
-  *`Python` · `FastAPI` · `PostgreSQL` · `SQLAlchemy` · `GPT-4o Vision` · `Docker` · `Cloudflare R2`*
-
-- **💼 RecruitCentral – Recruiting Management Platform** — Scalable Node.js/Express REST API with RBAC, AI resume/PDF data extraction, and a RAG-powered internal knowledge-base chatbot using vector embeddings.  
-  *`Node.js` · `Express.js` · `MongoDB` · `LangChain` · `RAG` · `Vector DBs`*
-
-- **📝 Proposal AI – Automated Proposal Generation** — Serverless backend on Vercel using LLMs and prompt engineering to generate tailored business proposals with Supabase versioning and tracking.  
-  *`Python / Node.js` · `REST APIs` · `LLMs` · `Vercel` · `Supabase`*
-
-- **🚗 Ride-Sharing Application** — Real-time Django & DRF backend supporting the full ride lifecycle, driver discovery, secure auth, and live rider/driver updates over WebSockets.  
-  *`Python` · `Django` · `Django REST Framework` · `WebSockets`*
-
-- **📈 [Sales Visualization Project](https://github.com/msaqlain05/Sales_Visualization_Project)** — Monthly electronics sales analysis across 4 products generating 5 Matplotlib charts and an automated PDF report.  
-  *`Python` · `Matplotlib` · `CSV` · `PdfPages`*
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 Cockpit – AI Software Builder</h3>
+      <p><em>Backend & AI Engineer</em></p>
+      <p>Stateful multi-agent LangGraph & Claude 3.5 Sonnet pipeline that converts Excel formulas and data into Software Requirement Documents (SRDs) and single-file web prototypes with PostgreSQL memory.</p>
+      <p><code>Python</code> <code>Flask</code> <code>LangGraph</code> <code>LangChain</code> <code>Claude 3.5</code> <code>PostgreSQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 ScholarAI – Scholarship Platform</h3>
+      <p><em>Backend Developer</em></p>
+      <p>Async FastAPI platform featuring JWT/RBAC auth, OpenAI GPT-4o Vision OCR document verification, automated eligibility scoring, and Cloudflare R2 object storage.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>GPT-4o Vision</code> <code>Docker</code> <code>Cloudflare R2</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💼 RecruitCentral – Recruiting Platform</h3>
+      <p><em>Backend & AI Developer</em></p>
+      <p>Scalable Node.js/Express REST API with RBAC, AI resume/PDF data extraction, and a RAG-powered knowledge-base chatbot using vector embeddings and semantic search.</p>
+      <p><code>Node.js</code> <code>Express.js</code> <code>MongoDB</code> <code>LangChain</code> <code>RAG</code> <code>Vector DBs</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📝 Proposal AI – Proposal Generator</h3>
+      <p><em>Backend & AI Developer</em></p>
+      <p>Serverless backend on Vercel using LLMs and optimized prompt engineering to generate tailored business proposals with Supabase document versioning and tracking.</p>
+      <p><code>Python / Node.js</code> <code>REST APIs</code> <code>LLMs</code> <code>Vercel</code> <code>Supabase</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚗 Ride-Sharing Application</h3>
+      <p><em>Backend Developer</em></p>
+      <p>Real-time Django & DRF backend powering the full ride lifecycle, driver discovery, secure authentication, and live rider/driver status updates via WebSockets.</p>
+      <p><code>Python</code> <code>Django</code> <code>Django DRF</code> <code>WebSockets</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📈 <a href="https://github.com/msaqlain05/Sales_Visualization_Project">Sales Visualization Project</a></h3>
+      <p><em>Data Analysis & Visualization</em></p>
+      <p>Monthly electronics sales analysis across 4 products generating 5 Matplotlib charts (line, bar, pie, multi-line, dashboard) and an automated PDF report.</p>
+      <p><code>Python</code> <code>Matplotlib</code> <code>CSV</code> <code>PdfPages</code></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
