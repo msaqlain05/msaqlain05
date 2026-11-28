@@ -90,23 +90,6 @@ class MuhammadSaqlain:
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=msaqlain05&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=msaqlain05&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=msaqlain05&theme=tokyonight&hide_border=true&background=0D1117&ring=667EEA&fire=FF6B6B&currStreakLabel=667EEA)](https://git.io/streak-stats)
-
-</div>
-
----
-
 ## 🚀 Featured Projects
 
 <div align="center">
