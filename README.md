@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&width=600&lines=👋+Hi%2C+I'm+Muhammad+Saqlain!;🤖+AI+Engineer+%7C+Backend+Developer;🐍+Python+%7C+FastAPI+%7C+Django;🧠+Building+Intelligent+Systems;🚀+Turning+Ideas+into+Products)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&width=600&lines=👋+Hi%2C+I'm+Muhammad+Saqlain!;🤖+AI+Engineer+%7C+Backend+Engineer;🐍+Python+%7C+FastAPI+%7C+Django;🧠+Building+Intelligent+Systems;🚀+Turning+Ideas+into+Products)](https://git.io/typing-svg)
 
 </div>
 
