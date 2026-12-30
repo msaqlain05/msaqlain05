@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="86" viewBox="0 0 420 86">
+<title>ScholarAI — Scholarship screening</title>
+<rect width="420" height="86" rx="10" fill="#0d152b"/>
+<rect x="14" y="14" width="58" height="58" rx="13" fill="#ae98ff" opacity=".11"/>
+<path transform="translate(23 23)" d="M2 15L20 6L38 15L20 24Z M9 19V29Q20 37 31 29V19 M37 16V28" stroke="#ae98ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="89" y="39" font-family="Arial,sans-serif" font-weight="bold" font-size="25" fill="#f6f8ff">ScholarAI</text>
+<text x="90" y="62" font-family="Consolas,monospace" font-size="15" fill="#ae98ff" letter-spacing="1">SCHOLARSHIP SCREENING</text>
+</svg>

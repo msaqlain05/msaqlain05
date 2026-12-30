@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="86" viewBox="0 0 420 86">
+<title>RecruitCentral — Recruiting assistant</title>
+<rect width="420" height="86" rx="10" fill="#0d152b"/>
+<rect x="14" y="14" width="58" height="58" rx="13" fill="#77baff" opacity=".11"/>
+<path transform="translate(23 23)" d="M6 33V5H27V13 M11 12H21 M11 18H16 M31 24A7 7 0 1 1 17 24A7 7 0 1 1 31 24 M29 29L37 37" stroke="#77baff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="89" y="39" font-family="Arial,sans-serif" font-weight="bold" font-size="25" fill="#f6f8ff">RecruitCentral</text>
+<text x="90" y="62" font-family="Consolas,monospace" font-size="15" fill="#77baff" letter-spacing="1">RECRUITING ASSISTANT</text>
+</svg>
